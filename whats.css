@@ -1,0 +1,108 @@
+* {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+
+    a {
+        color: #fcffff;
+    }
+}
+
+body {
+    background: #ebeaea;
+}
+
+:root {
+    --color-primary: #14105e;
+    --color-secondry: #362daa;
+}
+
+
+.whats-section {
+    height: 50vh;
+    background: var(--color-primary);
+
+    .whats-title {
+        color: #fff;
+        text-align: center;
+        margin-top: 100px;
+
+        h1 {
+            font-size: 45px;
+            letter-spacing: 2px;
+        }
+    }
+}
+
+.whats-content {
+    margin-top: 10vh;
+
+    .content-help {
+        position: relative;
+        background: #ebeaea;
+        margin-top: 15px;
+
+        .title-help {
+            position: relative;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 0 50px;
+            padding: 15px 25px;
+            color: #100d42;
+            background: #fff;
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+
+            h3 {
+                margin-left: 11px;
+                font-size: 25px;
+            }
+
+            .fab {
+                cursor: pointer;
+                font-size: 12px;
+                color: var(--color-secondry);
+            }
+        }
+
+        /* display: inline-block; */
+
+        .paragraph {
+
+            width: 92.6%;
+            padding: 25px 35px;
+            background: #fff;
+            margin-left: 50px;
+            border-bottom-left-radius: 15px;
+            border-bottom-right-radius: 15px;
+
+            &::before {
+                position: absolute;
+                content: "";
+                width: 90%;
+
+                text-align: center;
+                height: 1px;
+                background: #352daa4b;
+                top: 70px;
+                left: 70px;
+                z-index: 2;
+            }
+
+
+
+            opacity: 0;
+            display: none;
+            height: 0;
+        }
+
+        .active {
+            display: block;
+            opacity: 1;
+            height: auto;
+        }
+    }
+}
